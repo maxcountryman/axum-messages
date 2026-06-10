@@ -14,11 +14,11 @@ repository = "https://github.com/maxcountryman/axum-messages"
 [dependencies]
 axum-core = "0.5.0"
 http = "1.0.0"
-parking_lot = "0.12.1"
+parking_lot = { version = "0.12.1", features = ["serde"] }
 serde = { version = "1.0.195", features = ["derive"] }
 serde_json = "1"
 tower = "0.5"
-tower-sessions-core = "0.14.0"
+tower-sessions-core = "0.15.0"
 tracing = { version = "0.1.40", features = ["log"] }
 
 [dev-dependencies]
@@ -27,7 +27,7 @@ http-body-util = "0.1"
 hyper = "1.0"
 tokio = { version = "1.20", features = ["macros", "rt-multi-thread"] }
 tower = "0.5"
-tower-sessions = "0.14.0"
+tower-sessions = "0.15.0"
 
 [[example]]
 name = "basic"
