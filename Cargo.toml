@@ -5,7 +5,6 @@ edition = "2021"
 authors = ["Max Countryman <hello@maxcountryman.com>"]
 categories = ["asynchronous", "network-programming", "web-programming"]
 description = "🛎️ One-time notification messages for Axum."
-homepage = "https://github.com/maxcountryman/axum-messages"
 keywords = ["axum", "flash", "message", "messages", "notification"]
 license = "MIT"
 readme = "README.md"
