@@ -392,8 +392,8 @@ where
     }
 
     fn call(&mut self, mut req: Request<ReqBody>) -> Self::Future {
-        // Because the inner service can panic until ready, we need to ensure we only
-        // use the ready service.
+        // Because the inner service can panic until ready, we need to ensure we
+        // only use the ready service.
         //
         // See: https://docs.rs/tower/latest/tower/trait.Service.html#be-careful-when-cloning-inner-services
         let clone = self.inner.clone();
